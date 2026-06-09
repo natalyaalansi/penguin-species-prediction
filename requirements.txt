@@ -1,0 +1,8 @@
+pydantic
+pandas
+scikit-learn
+uvicorn
+fastapi
+streamlit
+requests
+matplotlib
